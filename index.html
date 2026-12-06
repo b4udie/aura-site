@@ -1,0 +1,69 @@
+---
+lang: en
+ref: home
+landing: true
+permalink: /
+title: "Block Ads and Trackers in Every App on iPhone"
+description: "Aura blocks ads and trackers in all apps and games on your iPhone, not just Safari. Encrypted DNS, no VPN tunnel, no account, set up in a minute."
+---
+{%- assign img = "/assets/img/en/" -%}
+<section class="hero">
+  <div>
+    <h1>Block ads and trackers in every app on your iPhone</h1>
+    <p class="lead">Safari ad blockers stop at Safari. Aura works across your whole iPhone, in apps, games and every browser, by refusing to look up ad and tracker servers before anything is downloaded.</p>
+    {% include cta.html %}
+  </div>
+  <img class="shot" src="{{ img }}01_protected.webp" alt="Aura app showing protection turned on" width="600" height="1304" fetchpriority="high">
+</section>
+
+<section class="points">
+  <div class="card"><h3>Every app, not just Safari</h3><p>Ad networks and analytics are blocked system-wide: games, news apps, shopping apps, Chrome, Safari.</p></div>
+  <div class="card"><h3>No VPN tunnel</h3><p>Aura changes only which DNS server your iPhone asks. Your traffic is not rerouted, so there is no slowdown and no battery drain.</p></div>
+  <div class="card"><h3>No account, no browsing logs</h3><p>There is nothing to sign up for. Lookups travel over encrypted DNS, so public Wi‑Fi and carriers can't read them.</p></div>
+</section>
+
+<h2>What Aura does</h2>
+<p>Every app on your iPhone constantly asks for addresses like <code>googleads.g.doubleclick.net</code> or <code>applovin.com</code>. Aura answers those lookups for you. Ad, tracker, telemetry and known phishing domains get no answer, so the request never happens. Everything else loads as usual.</p>
+<div class="gallery">
+  <img src="{{ img }}02_no_vpn_games.webp" alt="Ads in games blocked: Unity Ads and AppLovin requests stopped" width="600" height="1304" loading="lazy">
+  <img src="{{ img }}03_activity.webp" alt="Live log of every DNS request your apps make" width="600" height="1304" loading="lazy">
+  <img src="{{ img }}04_data_saver.webp" alt="Blocked requests are never downloaded, saving mobile data" width="600" height="1304" loading="lazy">
+  <img src="{{ img }}06_secure_network.webp" alt="Encrypted DNS on public Wi‑Fi" width="600" height="1304" loading="lazy">
+  <img src="{{ img }}05_get_started.webp" alt="Set up in under a minute" width="600" height="1304" loading="lazy">
+  <img src="{{ img }}10_pause.webp" alt="Pause protection with one tap" width="600" height="1304" loading="lazy">
+</div>
+
+<h2>How it compares</h2>
+<table class="compare">
+  <thead><tr><th></th><th>Safari content blocker</th><th>VPN-based blocker</th><th>Aura</th></tr></thead>
+  <tbody>
+    <tr><td>Works in apps and games</td><td>No, Safari only</td><td>Yes</td><td>Yes</td></tr>
+    <tr><td>Routes your traffic through a tunnel</td><td>No</td><td>Yes</td><td>No</td></tr>
+    <tr><td>Conflicts with your work VPN</td><td>No</td><td>Often</td><td>No</td></tr>
+    <tr><td>Hides cosmetic gaps on web pages</td><td>Yes</td><td>No</td><td>No</td></tr>
+    <tr><td>Blocks YouTube and Instagram ads</td><td>Partly, in Safari</td><td>No</td><td>No</td></tr>
+  </tbody>
+</table>
+<p>Being upfront: no DNS blocker can remove ads that a service delivers from the same servers as its content, which is how YouTube, Instagram and Facebook work. Aura is for everything else.</p>
+
+<h2>Set up in about a minute</h2>
+<ol>
+  <li>Install Aura and tap <strong>Set Up Protection</strong>. Aura saves an encrypted DNS profile to your iPhone.</li>
+  <li>Open <strong>Settings → General → VPN &amp; Device Management → DNS</strong> and choose <strong>Aura</strong>. The app walks you through each screen.</li>
+  <li>Come back to Aura. The shield turns on and the activity log starts filling in.</li>
+</ol>
+<p>Aura needs iOS 26 or later. It is free to download and starts with a 3-day free trial.</p>
+
+<h2 id="guides">Guides</h2>
+<ul class="guides-list">
+{%- assign gs = site.pages | where: "lang", "en" | where: "layout", "guide" | sort: "order" %}
+{%- for g in gs %}
+  <li><a href="{{ g.url }}">{{ g.title }}<span>{{ g.description }}</span></a></li>
+{%- endfor %}
+</ul>
+
+<div class="get-app" style="margin-top:56px">
+  <img src="/assets/img/icon-512.png" alt="" width="56" height="56">
+  <p class="get-app-title">Try Aura on your iPhone</p>
+  {% include cta.html %}
+</div>

@@ -1,0 +1,86 @@
+{%- assign t = site.data.i18n[page.lang] -%}
+<!doctype html>
+<html lang="{{ t.html_lang }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="apple-itunes-app" content="app-id={{ site.app_id }}">
+  <meta name="theme-color" content="#060A18">
+  <link rel="icon" href="/assets/img/icon-512.png">
+  <link rel="apple-touch-icon" href="/assets/img/icon-512.png">
+  <link rel="stylesheet" href="/assets/css/site.css">
+  {%- if page.ref %}
+  {%- assign alts = site.pages | where: "ref", page.ref %}
+  {%- for p in alts %}
+  <link rel="alternate" hreflang="{{ site.data.i18n[p.lang].html_lang }}" href="{{ site.url }}{{ p.url }}">
+  {%- if p.lang == "en" %}<link rel="alternate" hreflang="x-default" href="{{ site.url }}{{ p.url }}">{% endif %}
+  {%- endfor %}
+  {%- endif %}
+  {% seo %}
+  <meta property="og:locale" content="{{ t.og_locale }}">
+  {%- if page.layout == "guide" %}
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": {{ page.title | jsonify }},
+    "description": {{ page.description | jsonify }},
+    "inLanguage": "{{ t.html_lang }}",
+    "datePublished": "{{ page.date | date_to_xmlschema }}",
+    "dateModified": "{{ page.updated | default: page.date | date_to_xmlschema }}",
+    "mainEntityOfPage": "{{ site.url }}{{ page.url }}",
+    "image": "{{ site.url }}/assets/img/og.png",
+    "author": { "@type": "Organization", "name": "Aura", "url": "{{ site.url }}/" },
+    "publisher": { "@type": "Organization", "name": "Aura", "logo": { "@type": "ImageObject", "url": "{{ site.url }}/assets/img/icon-512.png" } }
+  }
+  </script>
+  {%- if page.faq %}
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {%- for q in page.faq %}
+      { "@type": "Question", "name": {{ q.q | jsonify }}, "acceptedAnswer": { "@type": "Answer", "text": {{ q.a | jsonify }} } }{% unless forloop.last %},{% endunless %}
+      {%- endfor %}
+    ]
+  }
+  </script>
+  {%- endif %}
+  {%- endif %}
+  {%- if page.landing %}
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "MobileApplication",
+    "name": "Aura: Ad Blocker & Private DNS",
+    "operatingSystem": "iOS 26.0 or later",
+    "applicationCategory": "UtilitiesApplication",
+    "inLanguage": "{{ t.html_lang }}",
+    "url": "{{ site.url }}{{ page.url }}",
+    "downloadUrl": "https://apps.apple.com/app/id{{ site.app_id }}",
+    "image": "{{ site.url }}/assets/img/icon-512.png",
+    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+    "description": {{ page.description | jsonify }}
+  }
+  </script>
+  {%- endif %}
+</head>
+<body>
+  <header class="top">
+    <a class="brand" href="{{ t.home }}"><img src="/assets/img/icon-512.png" alt="" width="32" height="32">Aura</a>
+    <nav>
+      <a href="{{ t.guides_url }}{% if page.lang == 'en' %}{% else %}#guides{% endif %}">{{ t.guides }}</a>
+      <details class="langs"><summary>{{ t.langs }}</summary>
+        <a href="/" hreflang="en">English</a><a href="/de/" hreflang="de">Deutsch</a><a href="/pt-br/" hreflang="pt-BR">Português (Brasil)</a><a href="/th/" hreflang="th">ไทย</a>
+      </details>
+    </nav>
+  </header>
+  <main>
+    {{ content }}
+  </main>
+  <footer>
+    <p>© {{ site.time | date: "%Y" }} Aura · <a href="https://b4udie.github.io/aura-legal/privacy-policy.html">{{ t.privacy }}</a> · <a href="https://b4udie.github.io/aura-legal/terms-of-service.html">{{ t.terms }}</a></p>
+  </footer>
+</body>
+</html>

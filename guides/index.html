@@ -1,0 +1,14 @@
+---
+lang: en
+permalink: /guides/
+title: "iPhone Ad Blocking and Privacy Guides"
+description: "Step-by-step guides to blocking ads in games and apps, setting up private DNS and stopping trackers on iPhone."
+---
+<h1>iPhone ad blocking and privacy guides</h1>
+<p class="lead">Practical, honest how-tos: what works on iPhone, what doesn't, and how to set it up.</p>
+<ul class="guides-list">
+{%- assign gs = site.pages | where: "lang", "en" | where: "layout", "guide" | sort: "order" %}
+{%- for g in gs %}
+  <li><a href="{{ g.url }}">{{ g.title }}<span>{{ g.description }}</span></a></li>
+{%- endfor %}
+</ul>

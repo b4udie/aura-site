@@ -1,0 +1,61 @@
+# UI strings per site language. Keys of this map = `lang` front matter of a page.
+en:
+  html_lang: en
+  og_locale: en_US
+  home: /
+  cta: Download on the App Store
+  cta_sub: Free download · 3-day free trial · iOS 26 or later
+  guides: Guides
+  guides_url: /guides/
+  updated: Updated
+  faq: Frequently asked questions
+  get_app: Try Aura on your iPhone
+  privacy: Privacy Policy
+  terms: Terms of Use
+  contact: Contact
+  langs: Language
+th:
+  html_lang: th
+  og_locale: th_TH
+  home: /th/
+  cta: ดาวน์โหลดบน App Store
+  cta_sub: ดาวน์โหลดฟรี · ทดลองใช้ฟรี 3 วัน · iOS 26 ขึ้นไป
+  guides: คู่มือ
+  guides_url: /th/
+  updated: อัปเดต
+  faq: คำถามที่พบบ่อย
+  get_app: ลองใช้ Aura บน iPhone ของคุณ
+  privacy: นโยบายความเป็นส่วนตัว
+  terms: ข้อกำหนดการใช้งาน
+  contact: ติดต่อ
+  langs: ภาษา
+pt-br:
+  html_lang: pt-BR
+  og_locale: pt_BR
+  home: /pt-br/
+  cta: Baixar na App Store
+  cta_sub: Download grátis · 3 dias de teste grátis · iOS 26 ou posterior
+  guides: Guias
+  guides_url: /pt-br/
+  updated: Atualizado em
+  faq: Perguntas frequentes
+  get_app: Experimente o Aura no seu iPhone
+  privacy: Política de Privacidade
+  terms: Termos de Uso
+  contact: Contato
+  langs: Idioma
+de:
+  html_lang: de
+  og_locale: de_DE
+  home: /de/
+  cta: Laden im App Store
+  cta_sub: Kostenloser Download · 3 Tage gratis testen · ab iOS 26
+  guides: Anleitungen
+  guides_url: /de/
+  updated: Aktualisiert
+  faq: Häufige Fragen
+  get_app: Aura auf dem iPhone ausprobieren
+  privacy: Datenschutzerklärung
+  terms: Nutzungsbedingungen
+  contact: Kontakt
+  langs: Sprache

@@ -1,0 +1,24 @@
+title: Aura
+description: System-wide ad and tracker blocker for iPhone — encrypted DNS, no VPN tunnel, no account.
+url: https://aura-shield.app
+baseurl: ""
+lang: en
+app_id: "6798394512"
+# shortcut: App Store campaign links need the ASC provider token (pt) to attribute per page;
+# without it Apple still counts these installs under Source → Web Referrer → aura-shield.app.
+provider_token: ""
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
+logo: /assets/img/icon-512.png
+social:
+  name: Aura
+  links:
+    - https://apps.apple.com/app/id6798394512
+defaults:
+  - scope: { path: "" }
+    values: { layout: default, image: /assets/img/og.png }
+exclude: [README.md, _notes, Gemfile, Gemfile.lock, vendor]
+kramdown:
+  input: GFM
+  auto_ids: true

@@ -1,0 +1,22 @@
+---
+layout: default
+---
+{%- assign t = site.data.i18n[page.lang] -%}
+<article class="guide">
+  <p class="crumbs"><a href="{{ t.home }}">Aura</a> › <a href="{{ t.guides_url }}">{{ t.guides }}</a></p>
+  <h1>{{ page.title }}</h1>
+  <p class="meta">{{ t.updated }} <time datetime="{{ page.updated | default: page.date | date: '%Y-%m-%d' }}">{{ page.updated | default: page.date | date: "%Y-%m-%d" }}</time></p>
+  {{ content }}
+  {%- if page.faq %}
+  <h2 id="faq">{{ t.faq }}</h2>
+  {%- for q in page.faq %}
+  <h3>{{ q.q }}</h3>
+  <p>{{ q.a }}</p>
+  {%- endfor %}
+  {%- endif %}
+  <aside class="get-app">
+    <img src="/assets/img/icon-512.png" alt="" width="56" height="56">
+    <p class="get-app-title">{{ t.get_app }}</p>
+    {% include cta.html %}
+  </aside>
+</article>

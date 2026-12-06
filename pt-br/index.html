@@ -1,0 +1,69 @@
+---
+lang: pt-br
+ref: home
+landing: true
+permalink: /pt-br/
+title: "Bloqueador de anúncios para todos os apps do iPhone"
+description: "O Aura bloqueia anúncios e rastreadores em todos os apps e jogos do iPhone, não só no Safari. DNS criptografado, sem túnel VPN, sem conta, pronto em um minuto."
+---
+{%- assign img = "/assets/img/pt-br/" -%}
+<section class="hero">
+  <div>
+    <h1>Bloqueie anúncios e rastreadores em todos os apps do seu iPhone</h1>
+    <p class="lead">Bloqueador do Safari só funciona no Safari. O Aura vale para o iPhone inteiro — apps, jogos e qualquer navegador — porque se recusa a procurar os servidores de anúncios e rastreadores antes que qualquer coisa seja baixada.</p>
+    {% include cta.html %}
+  </div>
+  <img class="shot" src="{{ img }}01_protected.webp" alt="App Aura com a proteção ativada" width="600" height="1304" fetchpriority="high">
+</section>
+
+<section class="points">
+  <div class="card"><h3>Em todo app, não só no Safari</h3><p>Redes de anúncios e de análise ficam bloqueadas no sistema todo: jogos, apps de notícias, apps de compras, Chrome, Safari.</p></div>
+  <div class="card"><h3>Sem túnel de VPN</h3><p>O Aura muda apenas qual servidor DNS o seu iPhone consulta. Seu tráfego não é desviado, então a internet não fica mais lenta e a bateria não sofre.</p></div>
+  <div class="card"><h3>Sem conta, sem histórico</h3><p>Não há cadastro. As consultas viajam por DNS criptografado, então o Wi‑Fi público e a operadora não conseguem lê-las.</p></div>
+</section>
+
+<h2>O que o Aura faz</h2>
+<p>Todo app do seu iPhone vive pedindo endereços como <code>googleads.g.doubleclick.net</code> ou <code>applovin.com</code>. O Aura responde a essas consultas por você. Domínios de anúncios, rastreadores, telemetria e phishing conhecido ficam sem resposta, então a requisição nem acontece. Todo o resto carrega normalmente — no Wi‑Fi e nos dados móveis.</p>
+<div class="gallery">
+  <img src="{{ img }}02_no_vpn_games.webp" alt="Anúncios em jogos bloqueados: requisições do Unity Ads e do AppLovin barradas" width="600" height="1304" loading="lazy">
+  <img src="{{ img }}03_activity.webp" alt="Registro ao vivo de cada consulta DNS feita pelos seus apps" width="600" height="1304" loading="lazy">
+  <img src="{{ img }}04_data_saver.webp" alt="Requisições bloqueadas nunca são baixadas, o que poupa dados móveis" width="600" height="1304" loading="lazy">
+  <img src="{{ img }}06_secure_network.webp" alt="DNS criptografado no Wi‑Fi público" width="600" height="1304" loading="lazy">
+  <img src="{{ img }}05_get_started.webp" alt="Configuração em menos de um minuto" width="600" height="1304" loading="lazy">
+  <img src="{{ img }}10_pause.webp" alt="Pausar a proteção com um toque" width="600" height="1304" loading="lazy">
+</div>
+
+<h2>Como ele se compara</h2>
+<table class="compare">
+  <thead><tr><th></th><th>Bloqueador do Safari</th><th>Bloqueador com VPN</th><th>Aura</th></tr></thead>
+  <tbody>
+    <tr><td>Funciona em apps e jogos</td><td>Não, só no Safari</td><td>Sim</td><td>Sim</td></tr>
+    <tr><td>Passa seu tráfego por um túnel</td><td>Não</td><td>Sim</td><td>Não</td></tr>
+    <tr><td>Conflita com a VPN do trabalho</td><td>Não</td><td>Com frequência</td><td>Não</td></tr>
+    <tr><td>Esconde os espaços vazios nas páginas</td><td>Sim</td><td>Não</td><td>Não</td></tr>
+    <tr><td>Bloqueia anúncios do YouTube e do Instagram</td><td>Em parte, no Safari</td><td>Não</td><td>Não</td></tr>
+  </tbody>
+</table>
+<p>Sendo franco: nenhum bloqueador de DNS consegue tirar anúncios que um serviço entrega pelos mesmos servidores do conteúdo — e é assim que funcionam YouTube, Instagram e Facebook. O Aura é para todo o resto.</p>
+
+<h2>Configure em cerca de um minuto</h2>
+<ol>
+  <li>Instale o Aura e toque em <strong>Configurar proteção</strong>. O Aura salva um perfil de DNS criptografado no seu iPhone.</li>
+  <li>Abra <strong>Ajustes → Geral → Gestão de VPN e Dispositivo → DNS</strong> e escolha <strong>Aura</strong>. O app mostra cada tela do caminho.</li>
+  <li>Volte para o Aura. O escudo liga e o registro de atividade começa a se encher.</li>
+</ol>
+<p>O Aura precisa do iOS 26 ou posterior. O download é grátis e começa com 3 dias de teste grátis.</p>
+
+<h2 id="guides">Guias</h2>
+<ul class="guides-list">
+{%- assign gs = site.pages | where: "lang", "pt-br" | where: "layout", "guide" | sort: "order" %}
+{%- for g in gs %}
+  <li><a href="{{ g.url }}">{{ g.title }}<span>{{ g.description }}</span></a></li>
+{%- endfor %}
+</ul>
+
+<div class="get-app" style="margin-top:56px">
+  <img src="/assets/img/icon-512.png" alt="" width="56" height="56">
+  <p class="get-app-title">Experimente o Aura no seu iPhone</p>
+  {% include cta.html %}
+</div>
