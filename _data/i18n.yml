@@ -79,3 +79,19 @@ id:
   terms: Ketentuan Penggunaan
   contact: Kontak
   langs: Bahasa
+pl:
+  name: Polski
+  html_lang: pl
+  og_locale: pl_PL
+  home: /pl/
+  cta: Pobierz w App Store
+  cta_sub: Pobierz bezpłatnie · 3 dni próbne za darmo · iOS 26 lub nowszy
+  guides: Poradniki
+  guides_url: /pl/
+  updated: Zaktualizowano
+  faq: Najczęstsze pytania
+  get_app: Wypróbuj Aurę na swoim iPhonie
+  privacy: Polityka prywatności
+  terms: Warunki korzystania
+  contact: Kontakt
+  langs: Język
