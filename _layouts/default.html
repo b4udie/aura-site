@@ -72,7 +72,7 @@
     <nav>
       <a href="{{ t.guides_url }}{% if page.lang == 'en' %}{% else %}#guides{% endif %}">{{ t.guides }}</a>
       <details class="langs"><summary>{{ t.langs }}</summary>
-        <a href="/" hreflang="en">English</a><a href="/de/" hreflang="de">Deutsch</a><a href="/pt-br/" hreflang="pt-BR">Português (Brasil)</a><a href="/th/" hreflang="th">ไทย</a>
+        {% for l in site.data.i18n %}<a href="{{ l[1].home }}" hreflang="{{ l[1].html_lang }}">{{ l[1].name }}</a>{% endfor %}
       </details>
     </nav>
   </header>

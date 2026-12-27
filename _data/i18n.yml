@@ -1,5 +1,6 @@
 # UI strings per site language. Keys of this map = `lang` front matter of a page.
 en:
+  name: English
   html_lang: en
   og_locale: en_US
   home: /
@@ -15,6 +16,7 @@ en:
   contact: Contact
   langs: Language
 th:
+  name: ไทย
   html_lang: th
   og_locale: th_TH
   home: /th/
@@ -30,6 +32,7 @@ th:
   contact: ติดต่อ
   langs: ภาษา
 pt-br:
+  name: Português (Brasil)
   html_lang: pt-BR
   og_locale: pt_BR
   home: /pt-br/
@@ -45,6 +48,7 @@ pt-br:
   contact: Contato
   langs: Idioma
 de:
+  name: Deutsch
   html_lang: de
   og_locale: de_DE
   home: /de/
