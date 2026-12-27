@@ -95,3 +95,19 @@ pl:
   terms: Warunki korzystania
   contact: Kontakt
   langs: Język
+uk:
+  name: Українська
+  html_lang: uk
+  og_locale: uk_UA
+  home: /uk/
+  cta: Завантажити в App Store
+  cta_sub: Завантаження безкоштовне · Пробний період 3 дні · iOS 26 або новіша
+  guides: Інструкції
+  guides_url: /uk/
+  updated: Оновлено
+  faq: Поширені запитання
+  get_app: Спробуйте Aura на своєму iPhone
+  privacy: Політика конфіденційності
+  terms: Умови використання
+  contact: Контакти
+  langs: Мова
