@@ -111,3 +111,19 @@ uk:
   terms: Умови використання
   contact: Контакти
   langs: Мова
+ar:
+  name: العربية
+  html_lang: ar
+  og_locale: ar_SA
+  home: /ar/
+  cta: تنزيل من App Store
+  cta_sub: تنزيل مجاني · فترة تجريبية مجانية 3 أيام · يتطلب iOS 26 أو أحدث
+  guides: أدلة الاستخدام
+  guides_url: /ar/
+  updated: آخر تحديث
+  faq: الأسئلة الشائعة
+  get_app: جرّب Aura على الآيفون
+  privacy: سياسة الخصوصية
+  terms: شروط الاستخدام
+  contact: اتصل بنا
+  langs: اللغة
