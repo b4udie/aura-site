@@ -127,3 +127,19 @@ ar:
   terms: شروط الاستخدام
   contact: اتصل بنا
   langs: اللغة
+vi:
+  name: Tiếng Việt
+  html_lang: vi
+  og_locale: vi_VN
+  home: /vi/
+  cta: Tải về trên App Store
+  cta_sub: Tải về miễn phí · Dùng thử miễn phí 3 ngày · iOS 26 trở lên
+  guides: Hướng dẫn
+  guides_url: /vi/
+  updated: Cập nhật
+  faq: Câu hỏi thường gặp
+  get_app: Dùng thử Aura trên iPhone của bạn
+  privacy: Chính sách quyền riêng tư
+  terms: Điều khoản sử dụng
+  contact: Liên hệ
+  langs: Ngôn ngữ
