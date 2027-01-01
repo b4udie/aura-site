@@ -143,3 +143,19 @@ vi:
   terms: Điều khoản sử dụng
   contact: Liên hệ
   langs: Ngôn ngữ
+es:
+  name: Español
+  html_lang: es
+  og_locale: es_ES
+  home: /es/
+  cta: Descargar en el App Store
+  cta_sub: Descarga gratis · 3 días de prueba gratis · iOS 26 o posterior
+  guides: Guías
+  guides_url: /es/
+  updated: Actualizado
+  faq: Preguntas frecuentes
+  get_app: Prueba Aura en tu iPhone
+  privacy: Política de privacidad
+  terms: Términos de uso
+  contact: Contacto
+  langs: Idioma
